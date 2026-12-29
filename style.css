@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.5; }
+main { max-width: 34rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.6rem; line-height: 1.2; }
+label { display: block; margin-bottom: 0.75rem; }
+input, select { display: block; box-sizing: border-box; width: 100%; min-height: 2.75rem; padding: 0.5rem; font: inherit; border: 1px solid #888; border-radius: 6px; }
+input:read-only { background: color-mix(in srgb, currentColor 8%, transparent); border-style: dashed; }
+#error { color: light-dark(#b00020, #ff8a8a); min-height: 1.5em; }

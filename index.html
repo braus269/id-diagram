@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор влажного воздуха</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Калькулятор влажного воздуха</h1>
+    <p>Диаграмма с процессами нагрева, охлаждения и увлажнения: <a href="https://prosto-site.pro/calc/id/">prosto-site.pro/calc/id</a></p>
+    <form id="form" novalidate>
+      <label>Известные величины
+        <select name="mode">
+          <option value="temperature-humidity">Температура и относительная влажность</option>
+          <option value="temperature-humidityRatio">Температура и влагосодержание</option>
+          <option value="temperature-enthalpy">Температура и удельная энтальпия</option>
+          <option value="humidity-enthalpy">Относительная влажность и удельная энтальпия</option>
+          <option value="humidityRatio-enthalpy">Влагосодержание и удельная энтальпия</option>
+          <option value="humidity-humidityRatio">Относительная влажность и влагосодержание</option>
+        </select>
+      </label>
+      <label>Барометрическое давление, кПа <input name="pressure" inputmode="decimal" value="101,325"></label>
+      <label>Температура, °C <input name="temperature" inputmode="decimal" value="20"></label>
+      <label>Относительная влажность, % <input name="humidity" inputmode="decimal" value="50"></label>
+      <label>Влагосодержание d, г/кг с. в. <input name="humidityRatio" inputmode="decimal"></label>
+      <label>Удельная энтальпия i, кДж/кг с. в. <input name="enthalpy" inputmode="decimal"></label>
+      <label>Парциальное давление пара, кПа <input name="partialPressure" readonly></label>
+      <label>Давление насыщенного пара, кПа <input name="fullPressure" readonly></label>
+      <label>Температура точки росы, °C <input name="dewPoint" readonly></label>
+      <label>Температура мокрого термометра, °C <input name="wetBulb" readonly></label>
+      <label>Плотность, кг/м³ <input name="density" readonly></label>
+      <p id="error" role="alert"></p>
+    </form>
+  </main>
+  <script type="module" src="ui.js"></script>
+</body>
+</html>
